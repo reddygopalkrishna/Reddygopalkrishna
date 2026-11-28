@@ -9,7 +9,6 @@
 
 - 🤖 Building **open-source AI agents and Agent Skills** for Claude Code, Codex, Cursor, Copilot and Gemini CLI
 - 🚀 Shipping **fast, scalable, full-stack web applications** and freelance websites
-- 📈 Digging into **algo trading**: analysis, screening, risk checks, backtesting and paper trading
 - 🎨 Passionate about **modern UI/UX**, clean layouts and smooth interactions
 - 📩 Contact me: **reddygopalkrishna06@gmail.com**
 
